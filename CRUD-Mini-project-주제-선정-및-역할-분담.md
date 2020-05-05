@@ -18,6 +18,7 @@ file.c (file 관련 함수 구성)
 file.h (file 관련 함수 구성)
 Makefile
 .gitignore 파일 (*.o, *.exe)
+
 세부 항목 구성 👍
 이름
 중간 (40점만점)
