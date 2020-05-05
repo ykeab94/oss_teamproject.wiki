@@ -11,7 +11,6 @@ OSS 성적 관리 시스템 : OSS 수업을 하면서 지금까지의 학생들�
 
 파일 목록 👍  
 score.c (main 함수)
-
 manager.c (CRUD 구현)
 manager.h (CRUD 구현)
 file.c (file 관련 함수 구성)
