@@ -1,4 +1,3 @@
-내용 : 
 # mini project 
 
 ## 주제 👍 
